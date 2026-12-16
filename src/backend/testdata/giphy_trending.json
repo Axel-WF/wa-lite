@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "type": "gif",
+      "id": "dlBKeNrvU0UoI24FQo",
+      "title": "Robert Downey Jr Ok GIF",
+      "rating": "g",
+      "images": {
+        "original": {
+          "height": "450",
+          "width": "450",
+          "size": "4376686",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/giphy.gif",
+          "mp4_size": "143574",
+          "mp4": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/giphy.mp4",
+          "webp_size": "653638",
+          "webp": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/giphy.webp",
+          "frames": "38"
+        },
+        "original_mp4": {
+          "height": "450",
+          "width": "450",
+          "mp4_size": "143574",
+          "mp4": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/giphy.mp4"
+        },
+        "fixed_width": {
+          "height": "200",
+          "width": "200",
+          "size": "968395",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/200w.gif",
+          "mp4_size": "44295",
+          "mp4": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/200w.mp4",
+          "webp_size": "247776",
+          "webp": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/200w.webp"
+        },
+        "fixed_width_still": {
+          "height": "200",
+          "width": "200",
+          "size": "32190",
+          "url": "https://media0.giphy.com/media/v1.Y2lkPWNiMDI0NWIwZ3JwZ3UwbjFyaTh0ZjFhNGx4enlzZ2llanBxMjBucTJ3YWhsMWhuZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/dlBKeNrvU0UoI24FQo/200w_s.gif"
+        }
+      }
+    }
+  ],
+  "pagination": {
+    "total_count": 500,
+    "count": 1,
+    "offset": 0
+  },
+  "meta": {
+    "status": 200,
+    "msg": "OK"
+  }
+}
